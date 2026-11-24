@@ -83,7 +83,10 @@ def _model_for(provider: str, purpose: str) -> str:
         # 2026-09-29 已從 /v1/models 消失，呼叫回 410 Gone —— 症狀是
         # 每次分析都退到 Ollama，看起來像「備援很好用」而不是「主線壞了」。
         # 換模型前先用 scripts/check_llm.py --models 確認它還在清單上。
-        return _env("NVIDIA_MODEL", "nvidia/nemotron-3-super-120b-a12b")
+        # ⚠️ 在清單上也不代表叫得動：2026-11-13 nemotron-3-super-120b-a12b
+        # 仍列在 /v1/models，呼叫卻回 404「Function ... Not found for account」。
+        # 一定要實際跑 scripts/check_llm.py。
+        return _env("NVIDIA_MODEL", "nvidia/nemotron-3.5-super-vl-120b-a12b")
     if purpose == "chat" and (model := _env("OLLAMA_CHAT_MODEL")):
         return model
     return _env("OLLAMA_MODEL", "gemma3:4b")
