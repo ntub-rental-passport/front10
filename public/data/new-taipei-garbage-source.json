@@ -1,9 +1,9 @@
 {
-  "rows": 26655,
+  "rows": 26521,
   "districts": 29,
   "invalidCoordinates": 0,
   "apiUrl": "https://data.ntpc.gov.tw/api/datasets/edc3ad26-8ae7-4916-a00b-bc6048d19bf8/json",
-  "importedAt": "2026-09-10T10:39:52.186Z",
+  "importedAt": "2026-12-01T19:30:00.088Z",
   "sourceUpdatedAt": null,
-  "sha256": "427f39b0c7a0b4b2287b17676368fa256a24296fd62c96aa55dd20c092857181"
+  "sha256": "6e300a85c8ddfe73d43131501a4bb21a03ca4078524d8def66bab7b577cdde73"
 }
